@@ -10,7 +10,7 @@
 
 [Releases](../../releases/latest) 에서 받으세요.
 
-- `심박알람설치.exe` : 설치 프로그램 (이것만 받으면 됩니다)
+- `HeartAlarmSetup.exe` : 설치 프로그램 (이것만 받으면 됩니다)
 - `heart-alarm.apk` : 앱 파일 (설치 프로그램이 자동으로 받습니다)
 
 ## 설치 방법 · 사용 코드
